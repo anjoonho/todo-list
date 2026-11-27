@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To do list</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+  </head>
+  <body>
+    <main class="todo-app">
+      <h1 class="todo-app__title">To Do List</h1>
+
+      <form id="todo-form" class="todo-form">
+        <input
+          type="text"
+          id="todo-input"
+          class="todo-form__input"
+          placeholder="할 일을 입력하세요"
+        />
+        <button type="submit" id="add-btn" class="todo-form__submit-btn">추가</button>
+      </form>
+
+      <p id="todo-message" class="todo-app__message"></p>
+
+      <ul id="todo-list" class="todo-list">
+        <li class="todo-item">
+          <input type="checkbox" class="todo-item__checkbox" />
+          <span class="todo-item__title"></span>
+          <button type="button" class="todo-item__edit-btn">수정</button>
+          <button type="button" class="todo-item__delete-btn">삭제</button>
+        </li>
+      </ul>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
